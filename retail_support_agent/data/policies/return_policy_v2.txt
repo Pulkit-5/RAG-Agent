@@ -1,0 +1,14 @@
+Document ID: RET-002
+Title: Updated Retail Return Policy
+Version: 2.0
+Effective From: 2026-01-01
+Authority: 3
+
+Customers can return eligible products within 7 days
+of delivery.
+
+Products must be unused and in their original packaging.
+
+Grocery products are non-returnable.
+
+Defective products may be returned even if opened.

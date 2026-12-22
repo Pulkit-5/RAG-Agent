@@ -1,0 +1,5 @@
+doc_id,title,issuer,authority_level,doc_type,version,effective_from,effective_to,supersedes,scope_categories,scope_tiers,provenance,retrieved_on,synthetic
+RET-001,Retail Return Policy,Regional Office,3,notice,1.0,2025-01-01,,,ALL,ALL,Synthetic document,2026-12-21,Y
+RET-002,Updated Retail Return Policy,Regional Office,3,notice,2.0,2026-01-01,,,ALL,ALL,Synthetic document,2026-12-21,Y
+WR-001,Product Warranty Policy,Head Office,1,regulation,1.0,2025-01-01,,,ALL,ALL,Synthetic document,2026-12-21,Y
+WR-001,Refund Policy,Head Office,1,regulation,1.0,2025-01-01,,,ALL,ALL,Synthetic document,2026-12-21,Y

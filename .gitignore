@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+*.egg-info/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.cache
+.vscode/
+
+# Virtual environments
+myenv/
+venv/
+.venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.secret
+
+# Databases / vector stores
+*.db
+*.sqlite
+*.sqlite3
+retail_support_agent/data/checkpoints.sqlite
+retail_support_agent/data/chroma_db/
+retail_support_agent/app/database/*.db
+
+# JetBrains / PyCharm
+.idea/
+.idea/workspace.xml
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data generated at runtime (commit the generator script, not the output)
+retail_support_agent/data/generated/
